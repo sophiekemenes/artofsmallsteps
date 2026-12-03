@@ -171,3 +171,32 @@ Most az első képernyő alsó harmadát takarja. Javaslat: mobilon **keskeny s�
 3. **Hangos változat:** a „What you pack” lista azt írja: „Audio for every lesson”. A hirdetésszöveg szerint ez még nem létezik. **Igaz már?** Ha nem, ki kell venni, mert ez ígéret egy fizetős terméknél.
 4. **Melyik 3 vélemény** maradjon (a javaslatom: Laura, Attila, Zsolt)?
 5. **Január 3. után:** az ajánlat-dobozból kikerül a „Starts…” és az áthúzott ár; erre a végleges változatban külön sort írunk.
+
+---
+
+## 13. Repeat after me (Sophie saját szövege, JÓVÁHAGYVA 2026-12-03)
+
+Helye: sötétkék sáv közvetlenül az utolsó vásárlás gomb előtt (a „Your life doesn't need a dramatic plot twist” fölött).
+
+> **Repeat after me**
+> *(Out loud, if no one's listening. Quietly, if they are.)*
+>
+> I am the captain of my vessel.
+> Sometimes I don't feel it, but if I close my eyes, I can feel the wood of the wheel under my palm. I remember this feeling, and I never want to forget it.
+> The wind is my friend. The stars will guide me.
+> Everything I need is already mine. I just need to dig it up, like a buried chest full of treasure.
+> I can rechart my journey.
+> I deserve a clearer path.
+> I no longer want to live in the fog.
+> The world would be a far better place if more people found their true north…
+
+Javítások Sophie diktált szövegéhez képest: feelind → feeling; forget → forget it; unearth them / treasures → dig it up / treasure; exists in fog → live in the fog; will be a way better place if more people find → would be a far better place if more people found; steering wheel → wheel. „I deserve a clearer path”: Sophie választása. A zárójeles sor a `web-campaign` javaslata, Sophie jóváhagyta.
+
+## 14. Ami az előnézetben már kész (2026-12-03)
+
+- B nyitás, ajánlat-doboz, „Come aboard for £39” gomb (3 helyen).
+- Új sorrend; a Find Your Bearings feliratkozás a GYIK után (csak ezen az oldalon van feliratkozó űrlap, ezért nem vettük ki).
+- Telefonon a négy állomás keskeny sorokként, a hajónapló a megérintett sor alatt.
+- Süti-sáv telefonon (Tracking.astro, csak a megjelenés).
+- Repeat after me sáv.
+- A hangos leckék sora marad: Sophie szerint decemberben elkészülnek, még az első lecke előtt.
