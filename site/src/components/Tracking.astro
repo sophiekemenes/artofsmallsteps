@@ -49,6 +49,14 @@ const pixelId = tracking.metaPixelId;
       .aoss-consent-buttons{display:flex;gap:10px}
       .aoss-consent-buttons button{flex:1 1 0;min-height:44px;padding:10px 12px;font:600 15px/1.2 'Lora',Georgia,serif;color:#142230;background:#FBF1E3;border:1.5px solid #142230;border-radius:999px;cursor:pointer}
       .aoss-consent-buttons button:hover,.aoss-consent-buttons button:focus-visible{background:#142230;color:#FBF1E3;outline:none}
+      /* phones: a slim bar at the bottom instead of a card over a third of the screen (2026-12-03); same text, same buttons */
+      @media (max-width:600px){
+        .aoss-consent{left:0;right:0;bottom:0;max-width:none;padding:10px 14px 12px;border-radius:10px 10px 0 0;border-width:1px 0 0}
+        .aoss-consent-title{display:inline;font-size:16px;margin:0 4px 0 0}
+        .aoss-consent-text{display:inline;margin:0;font-size:13px;line-height:1.45}
+        .aoss-consent-buttons{margin-top:8px}
+        .aoss-consent-buttons button{min-height:40px;padding:6px 10px;font-size:14px}
+      }
     </style>
     <script is:inline define:vars={{ pixelId }}>
       (function () {
