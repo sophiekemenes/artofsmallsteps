@@ -63,3 +63,15 @@ Javaslat: **Vercel Web Analytics** bekapcsolása (az oldal már a Vercelen van, 
 2. **Facebook és Instagram alkalmazáson belüli böngészőben**: a hirdetés előnézetéből megnyitva végigkattintani az oldalt a Stripe fizetési oldalig (fizetés nélkül).
 3. Meta Events Manager → Test Events: PageView, ViewContent, InitiateCheckout látszik.
 4. Make: a Purchase szerveresemény tesztje (Sophie saját vásárlásával vagy egy Stripe-ban visszatérített rendeléssel, ezt Sophie csinálja, nem mi).
+
+## 8. Eredmény, 2026-11-23 – 12-03 (Sophie leállította 12-03-án)
+
+| Időszak | Költés | Kattintás (link) | LPV (Meta / Vercel) | InitiateCheckout | Vásárlás | Egy vásárlás ára |
+|---|---|---|---|---|---|---|
+| 11-23 – 12-03 | £55,01 | 50 | 10 / ~46 | 0 (Stripe: 0 checkout 11-24 óta) | 0 | – |
+
+- D vitte a költés 90%-át (link-CTR ~3,9%), B1 ~3,4%, C alig kapott megjelenést.
+- A Meta LPV alacsony, mert a pixel csak süti-elfogadás után fut; a Vercel ~46 FB/IG látogatót mutat (szinte mind mobil, UK).
+- **Lemorzsolódás: oldal → vásárlás gomb.** A hirdetés működik, a sales oldal nem konvertál. Következő lépés: az oldal mobilos átnézése hirdetésből érkező szemmel.
+- A £50-es fióklimit nem fogta meg a költést (valószínűleg nincs beállítva).
+- Vercel UTM-bontás csak fizetős csomagban érhető el.
