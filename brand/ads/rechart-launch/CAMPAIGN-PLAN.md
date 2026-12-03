@@ -75,3 +75,10 @@ Javaslat: **Vercel Web Analytics** bekapcsolása (az oldal már a Vercelen van, 
 - **Lemorzsolódás: oldal → vásárlás gomb.** A hirdetés működik, a sales oldal nem konvertál. Következő lépés: az oldal mobilos átnézése hirdetésből érkező szemmel.
 - A £50-es fióklimit nem fogta meg a költést (valószínűleg nincs beállítva).
 - Vercel UTM-bontás csak fizetős csomagban érhető el.
+
+### 8b. Kiegészítés (Sophie, 2026-12-03): 4 Find Your Bearings feliratkozó
+
+- A kampány alatt **4 új feliratkozó** jött a Find Your Bearings-re (EmailOctopus). Forrásuk nincs mérve, de a hirdetés hozta szinte az összes forgalmat.
+- Ha mind a hirdetésből jött: ~46 látogatóból 4 = **~9%**, **~£13,75 / feliratkozó** (£55,01 / 4).
+- Tanulság: az oldal nem volt halott, csak a fizetős lépés volt túl messze. Az emberek a közelebbi, ingyenes ajtón léptek be.
+- **2026-12-03: élesbe ment a sales page v2** (commit 4f2e381, lásd `SALES-PAGE-v2-DRAFT.md`): ár és gomb az első két képernyőn, ~21 képernyő a 29 helyett.
