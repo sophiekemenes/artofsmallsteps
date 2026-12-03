@@ -35,14 +35,14 @@
 
 A cél: aki a hirdetésből jön, ugyanazt a gondolatot lássa elsőnek. A legtöbb költést a „Draw your other map” videó vitte, a második a „I don't know what I want” (B1).
 
-### A) A térkép (a D videóhoz illik, ez vitte a költés 90%-át) ← **a javaslatom**
+### A) A térkép (a D videóhoz illik, ez vitte a költés 90%-át)
 
 > # Maybe you don't need a new life.
 > ## Just a different map.
 >
 > RECHART is a 15-lesson course by email for the moment when nothing is particularly wrong, but nothing feels particularly right, either.
 
-### B) A kérdés (a B1 hirdetéshez illik)
+### B) A kérdés (a B1 hirdetéshez illik) ← **SOPHIE VÁLASZTÁSA, 2026-12-03**
 
 > # “So what do you actually want?”
 > ## If that question makes you go quiet, you're in the right place.
@@ -166,7 +166,7 @@ Most az első képernyő alsó harmadát takarja. Javaslat: mobilon **keskeny s�
 
 ## 12. Nyitott kérdések Sophie-nak
 
-1. **Melyik nyitás?** A, B vagy C (vagy saját).
+1. ~~**Melyik nyitás?**~~ **B, a kérdés** (Sophie, 2026-12-03).
 2. **A gomb szövege:** „Come aboard for £39” vagy maradjon „Start the Wayfinder journey”?
 3. **Hangos változat:** a „What you pack” lista azt írja: „Audio for every lesson”. A hirdetésszöveg szerint ez még nem létezik. **Igaz már?** Ha nem, ki kell venni, mert ez ígéret egy fizetős terméknél.
 4. **Melyik 3 vélemény** maradjon (a javaslatom: Laura, Attila, Zsolt)?
